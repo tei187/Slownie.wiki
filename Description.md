@@ -6,4 +6,5 @@ I've noticed that the required "words" transcription was often botched in order 
 
 ## Further reading
 [tei187/slownie @ packagist](https://packagist.org/packages/tei187/slownie)
+
 [List of ISO 4217 codes @ wikipedia](https://en.wikipedia.org/wiki/ISO_4217#Active_codes)
