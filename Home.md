@@ -2,4 +2,4 @@
 
 * Installation
 * Expansion
-* Documentation
+* [Documentation](https://github.com/tei187/Slownie/wiki/Documentation)
